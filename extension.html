@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potatite for Roblox: browser extension</title>
+<meta name="description" content="A free browser extension for roblox.com: a sortable server list, extra stats on game, profile and item pages, limited values, streamer blur and 319 switches, all set from a settings page inside Roblox.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+<script>try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="">Potatite</a>
+    <span class="ver">Extension v0.2.0</span>
+    <nav class="nav-links">
+      <a href="index.html">Launcher</a>
+      <a href="extension.html" aria-current="page">Extension</a>
+      <a href="#install">Install</a>
+      <a href="#ext-faq">FAQ</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://buymeacoffee.com/potatite" target="_blank" rel="noopener">Support me</a>
+    </nav>
+    <div class="nav-end">
+      <a class="btn main small" href="downloads/Potatite-Extension-0.2.0.zip" download>Download
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg></a>
+      <button class="theme-btn" id="theme" type="button" aria-label="Switch light or dark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <h1 class="hero-logo"><img src="img/logo.png" alt=""><span>Potatite <em class="hero-sub">for Roblox</em></span></h1>
+    <p class="tag">A browser extension for roblox.com. Sort servers properly, see the numbers Roblox leaves out, and switch off the parts of the site you don't use.</p>
+    <a class="btn main big" href="downloads/Potatite-Extension-0.2.0.zip" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+      Download the extension</a>
+    <div class="req">Chrome, Edge, Brave and Opera · 0.2.0 · <a href="#install">How to install</a></div>
+    <div class="agree-line">By downloading you agree to the <a href="terms.html">Terms of Service</a>.</div>
+    <div class="stats">
+      <span><b>319</b> features you can switch off</span>
+      <span><b>No</b> login or account</span>
+      <span><b>Free</b>, MIT licensed</span>
+    </div>
+
+    <div class="hero-shot">
+      <img class="main-shot" src="img/ext-servers.png" alt="The Potatite server list on a Roblox game page: join smallest server, sort by players, and a join and copy link button on each server">
+    </div>
+  </section>
+
+  <section class="block reveal" id="features">
+    <div class="wrap">
+      <h3>What you get on each page</h3>
+      <p>Potatite adds a small card under the page, styled to fit in with Roblox.</p>
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-tab="0">Games</button>
+        <button role="tab" aria-selected="false" data-tab="1">Profiles</button>
+        <button role="tab" aria-selected="false" data-tab="2">Items</button>
+        <button role="tab" aria-selected="false" data-tab="3">Communities</button>
+      </div>
+      <div class="shot-frame">
+        <img class="shot tab-shot on" src="img/ext-game.png" alt="Game page details: visits per day, favourites per 1,000 visits, exact likes and dislikes, game age, server count and creator">
+        <img class="shot tab-shot" src="img/ext-profile.png" alt="Profile details: verified, communities, games made, avatar type, outfit cost and quick links">
+        <img class="shot tab-shot" src="img/ext-item.png" alt="Item details: created date, copies made, RAP, favourites, original price and recent sales">
+        <img class="shot tab-shot" src="img/ext-community.png" alt="Community details: members, public games, created date, ranks and allies">
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal">
+    <div class="wrap">
+      <h3>Settings live inside Roblox</h3>
+      <p>Click the gear at the top right of roblox.com and pick <b>Potatite Settings</b>. Every feature has a switch, sorted into sections with a search box. There's no separate settings site to visit.</p>
+      <div class="pair">
+        <figure><img class="shot" src="img/ext-settings.png" alt="Potatite Settings on roblox.com: a sidebar of sections and a switch for every feature"><figcaption>roblox.com/potatite</figcaption></figure>
+        <figure><img class="shot popup-shot" src="img/ext-popup.png" alt="The Potatite popup with a few quick switches, bookmarks and recently viewed pages"><figcaption>The toolbar popup: quick switches, bookmarks and history</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal">
+    <div class="wrap">
+      <h3>The 319 features, by section</h3>
+      <p>Most are small. Turn on what you like and leave the rest.</p>
+      <div class="grid4">
+        <div class="tile"><h4>Experiences · 57</h4><p>Server list, visits per day, exact likes, badge rarity, game passes, sub-places, notes.</p></div>
+        <div class="tile"><h4>Profiles · 36</h4><p>Account age, past names, mutual friends, outfit cost, online alerts, hide profile sections.</p></div>
+        <div class="tile"><h4>Marketplace · 39</h4><p>Favourites, sales, original price, price history and Rolimons values for limiteds.</p></div>
+        <div class="tile"><h4>Navigation · 48</h4><p>Extra top-bar links, keyboard shortcuts, a back-to-top button, a tidier side menu.</p></div>
+        <div class="tile"><h4>Website look · 29</h4><p>Wider pages, square or round tiles, night light, your own accent colour and font.</p></div>
+        <div class="tile"><h4>Communities · 23</h4><p>Created date, ranks, allies, social links and total visits.</p></div>
+        <div class="tile"><h4>Privacy · 16 &amp; Accessibility · 16</h4><p>Blur your name, balance or friends on stream. Bigger text, underlined links, less motion.</p></div>
+        <div class="tile"><h4>And the rest · 55</h4><p>Home (13), Robux and transactions (11), misc (10), Friends (9), Avatar (8) and Trading (4).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal" id="install">
+    <div class="wrap">
+      <h3>How to install</h3>
+      <p>It isn't on the Chrome Web Store yet, so for now you add it by hand. It takes a minute.</p>
+      <ol class="steps">
+        <li><b>Download and unzip it.</b> Put the folder somewhere it can stay, like Documents. Your browser loads it from there.</li>
+        <li><b>Open your extensions page.</b> Type <code>chrome://extensions</code> in the address bar (on Edge, <code>edge://extensions</code>).</li>
+        <li><b>Turn on Developer mode.</b> It's a switch at the top right of that page (bottom left on Edge).</li>
+        <li><b>Click Load unpacked</b> and pick the unzipped folder, the one with <code>manifest.json</code> in it.</li>
+        <li><b>Open roblox.com.</b> Potatite Settings opens by itself the first time. After that it's in the gear menu.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block reveal" id="ext-safe">
+    <div class="wrap">
+      <h3>Privacy</h3>
+      <p>Potatite never asks for your password and doesn't read your cookies. It won't trade, send Robux or messages, or click anything for you, and it doesn't touch Roblox games. It only talks to Roblox and to Rolimons (for limited values). Notes, bookmarks and history stay in your browser. Full details are in the <a href="privacy.html">privacy policy</a>.</p>
+      <p>If anyone asks for your password or cookie "for Potatite", it's a scam.</p>
+    </div>
+  </section>
+
+  <section class="block reveal" id="ext-faq">
+    <div class="wrap">
+      <h3>Questions</h3>
+      <div class="faq">
+        <details><summary>Do I need the Potatite launcher?</summary><p>No. The extension works by itself in your browser. You can use either one, or both.</p></details>
+        <details><summary>Where are the settings?</summary><p>On roblox.com: click the gear at the top right and pick Potatite Settings, or go to roblox.com/potatite. The toolbar button also has a link to them.</p></details>
+        <details><summary>My browser warns about Developer mode extensions. Is that normal?</summary><p>Yes. Browsers show it for every extension added with Load unpacked. You can close it. Only download Potatite from this site.</p></details>
+        <details><summary>Where do limited values come from?</summary><p>Value, demand and trend come from Rolimons, a community site, and are estimates. RAP and sales come from Roblox.</p></details>
+        <details><summary>Is the ping in the server list my ping?</summary><p>No. It's the average ping of the players already in that server, as Roblox reports it. Yours may differ.</p></details>
+        <details><summary>How do I update it?</summary><p>Download the new zip, replace the files in your Potatite folder, then press the reload arrow on Potatite in your extensions page. Your settings are kept.</p></details>
+        <details><summary>How do I remove it?</summary><p>Click Remove on Potatite in your extensions page, then delete the folder.</p></details>
+        <details><summary>Is it made by Roblox?</summary><p>No. It's an unofficial extension, not made or endorsed by Roblox Corporation.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cta reveal">
+      <img src="img/logo.png" alt="">
+      <h2>Try it on roblox.com</h2>
+      <p>Free for Chrome, Edge, Brave and Opera.</p>
+      <a class="btn main big" href="downloads/Potatite-Extension-0.2.0.zip" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+        Download the extension</a>
+      <div class="agree-line">By downloading you agree to the <a href="terms.html">Terms of Service</a>.</div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="">Potatite</a>
+    <span>© 2026 the Potatite developers · MIT License · Not affiliated with Roblox Corporation. Roblox is a trademark of Roblox Corporation.</span>
+    <a href="index.html">Launcher</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://buymeacoffee.com/potatite" target="_blank" rel="noopener">Support me</a>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
