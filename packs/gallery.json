@@ -216,6 +216,38 @@
    "licenseFile": "OFL.txt"
   },
   {
+   "id": "nunito",
+   "name": "Nunito",
+   "group": "Rounded",
+   "file": "Nunito-Variable.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "comfortaa",
+   "name": "Comfortaa",
+   "group": "Rounded",
+   "file": "Comfortaa-Variable.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "caveat",
+   "name": "Caveat",
+   "group": "Handwriting",
+   "file": "Caveat-Variable.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "amatic-sc",
+   "name": "Amatic SC",
+   "group": "Handwriting",
+   "file": "AmaticSC-Bold.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
    "id": "luckiest-guy",
    "name": "Luckiest Guy",
    "group": "Cartoon",
@@ -236,6 +268,46 @@
    "name": "Bubblegum Sans",
    "group": "Cartoon",
    "file": "BubblegumSans-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "chewy",
+   "name": "Chewy",
+   "group": "Cartoon",
+   "file": "Chewy-Regular.ttf",
+   "license": "Apache-2.0",
+   "licenseFile": "LICENSE.txt"
+  },
+  {
+   "id": "lilita-one",
+   "name": "Lilita One",
+   "group": "Cartoon",
+   "file": "LilitaOne-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "titan-one",
+   "name": "Titan One",
+   "group": "Cartoon",
+   "file": "TitanOne-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "rubik-bubbles",
+   "name": "Rubik Bubbles",
+   "group": "Cartoon",
+   "file": "RubikBubbles-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "bungee",
+   "name": "Bungee",
+   "group": "Cartoon",
+   "file": "Bungee-Regular.ttf",
    "license": "OFL-1.1",
    "licenseFile": "OFL.txt"
   },
@@ -272,6 +344,22 @@
    "licenseFile": "OFL.txt"
   },
   {
+   "id": "tiny5",
+   "name": "Tiny5",
+   "group": "Pixel",
+   "file": "Tiny5-Variable.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "jersey-10",
+   "name": "Jersey 10",
+   "group": "Pixel",
+   "file": "Jersey10-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
    "id": "pacifico",
    "name": "Pacifico",
    "group": "Fancy",
@@ -296,6 +384,14 @@
    "licenseFile": "LICENSE.txt"
   },
   {
+   "id": "great-vibes",
+   "name": "Great Vibes",
+   "group": "Fancy",
+   "file": "GreatVibes-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
    "id": "orbitron",
    "name": "Orbitron",
    "group": "Sci-fi",
@@ -304,10 +400,34 @@
    "licenseFile": "OFL.txt"
   },
   {
+   "id": "russo-one",
+   "name": "Russo One",
+   "group": "Sci-fi",
+   "file": "RussoOne-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "audiowide",
+   "name": "Audiowide",
+   "group": "Sci-fi",
+   "file": "Audiowide-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
    "id": "creepster",
    "name": "Creepster",
    "group": "Spooky",
    "file": "Creepster-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "nosifer",
+   "name": "Nosifer",
+   "group": "Spooky",
+   "file": "Nosifer-Regular.ttf",
    "license": "OFL-1.1",
    "licenseFile": "OFL.txt"
   }
