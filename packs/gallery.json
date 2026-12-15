@@ -1,0 +1,414 @@
+{
+ "cursor": [
+  {
+   "id": "arrow-black",
+   "name": "Black arrow",
+   "group": "Arrows"
+  },
+  {
+   "id": "arrow-white",
+   "name": "White arrow",
+   "group": "Arrows"
+  },
+  {
+   "id": "arrow-red",
+   "name": "Red arrow",
+   "group": "Arrows"
+  },
+  {
+   "id": "arrow-orange",
+   "name": "Orange arrow",
+   "group": "Arrows"
+  },
+  {
+   "id": "arrow-yellow",
+   "name": "Yellow arrow",
+   "group": "Arrows"
+  },
+  {
+   "id": "arrow-green",
+   "name": "Green arrow",
+   "group": "Arrows"
+  },
+  {
+   "id": "arrow-blue",
+   "name": "Blue arrow",
+   "group": "Arrows"
+  },
+  {
+   "id": "arrow-purple",
+   "name": "Purple arrow",
+   "group": "Arrows"
+  },
+  {
+   "id": "arrow-pink",
+   "name": "Pink arrow",
+   "group": "Arrows"
+  },
+  {
+   "id": "arrow-rainbow",
+   "name": "Rainbow arrow",
+   "group": "Arrows"
+  },
+  {
+   "id": "heart-pink",
+   "name": "Pink heart",
+   "group": "Shapes"
+  },
+  {
+   "id": "heart-red",
+   "name": "Red heart",
+   "group": "Shapes"
+  },
+  {
+   "id": "heart-purple",
+   "name": "Purple heart",
+   "group": "Shapes"
+  },
+  {
+   "id": "heart-black",
+   "name": "Black heart",
+   "group": "Shapes"
+  },
+  {
+   "id": "star-gold",
+   "name": "Gold star",
+   "group": "Shapes"
+  },
+  {
+   "id": "star-blue",
+   "name": "Blue star",
+   "group": "Shapes"
+  },
+  {
+   "id": "sparkle-aqua",
+   "name": "Sparkle",
+   "group": "Shapes"
+  },
+  {
+   "id": "flower-pink",
+   "name": "Pink flower",
+   "group": "Shapes"
+  },
+  {
+   "id": "flower-yellow",
+   "name": "Sunflower",
+   "group": "Shapes"
+  },
+  {
+   "id": "moon-purple",
+   "name": "Moon",
+   "group": "Shapes"
+  },
+  {
+   "id": "flame-orange",
+   "name": "Flame",
+   "group": "Shapes"
+  },
+  {
+   "id": "bow-pink",
+   "name": "Pink bow",
+   "group": "Shapes"
+  },
+  {
+   "id": "bow-black",
+   "name": "Black bow",
+   "group": "Shapes"
+  }
+ ],
+ "sky": [
+  {
+   "id": "toon-day",
+   "name": "Sunny day"
+  },
+  {
+   "id": "cotton-candy",
+   "name": "Cotton candy"
+  },
+  {
+   "id": "sunset",
+   "name": "Sunset"
+  },
+  {
+   "id": "retro-sunset",
+   "name": "Retro sunset"
+  },
+  {
+   "id": "rainy",
+   "name": "Rainy"
+  },
+  {
+   "id": "thunderstorm",
+   "name": "Thunderstorm"
+  },
+  {
+   "id": "snowy",
+   "name": "Snowy"
+  },
+  {
+   "id": "starry-night",
+   "name": "Starry night"
+  },
+  {
+   "id": "northern-lights",
+   "name": "Northern lights"
+  },
+  {
+   "id": "galaxy",
+   "name": "Galaxy"
+  },
+  {
+   "id": "blood-moon",
+   "name": "Blood moon"
+  },
+  {
+   "id": "underwater",
+   "name": "Underwater"
+  },
+  {
+   "id": "volcano",
+   "name": "Volcano"
+  },
+  {
+   "id": "toxic",
+   "name": "Toxic"
+  },
+  {
+   "id": "pixel-day",
+   "name": "Pixel day"
+  },
+  {
+   "id": "pixel-night",
+   "name": "Pixel night"
+  }
+ ],
+ "font": [
+  {
+   "id": "fredoka",
+   "name": "Fredoka",
+   "group": "Rounded",
+   "file": "Fredoka-Variable.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "baloo-2",
+   "name": "Baloo 2",
+   "group": "Rounded",
+   "file": "Baloo2-Variable.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "comic-neue",
+   "name": "Comic Neue",
+   "group": "Rounded",
+   "file": "ComicNeue-Bold.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "patrick-hand",
+   "name": "Patrick Hand",
+   "group": "Rounded",
+   "file": "PatrickHand-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "luckiest-guy",
+   "name": "Luckiest Guy",
+   "group": "Cartoon",
+   "file": "LuckiestGuy-Regular.ttf",
+   "license": "Apache-2.0",
+   "licenseFile": "LICENSE.txt"
+  },
+  {
+   "id": "bangers",
+   "name": "Bangers",
+   "group": "Cartoon",
+   "file": "Bangers-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "bubblegum-sans",
+   "name": "Bubblegum Sans",
+   "group": "Cartoon",
+   "file": "BubblegumSans-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "press-start-2p",
+   "name": "Press Start 2P",
+   "group": "Pixel",
+   "file": "PressStart2P-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "pixelify-sans",
+   "name": "Pixelify Sans",
+   "group": "Pixel",
+   "file": "PixelifySans-Variable.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "vt323",
+   "name": "VT323",
+   "group": "Pixel",
+   "file": "VT323-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "silkscreen",
+   "name": "Silkscreen",
+   "group": "Pixel",
+   "file": "Silkscreen-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "pacifico",
+   "name": "Pacifico",
+   "group": "Fancy",
+   "file": "Pacifico-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "lobster",
+   "name": "Lobster",
+   "group": "Fancy",
+   "file": "Lobster-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "permanent-marker",
+   "name": "Permanent Marker",
+   "group": "Fancy",
+   "file": "PermanentMarker-Regular.ttf",
+   "license": "Apache-2.0",
+   "licenseFile": "LICENSE.txt"
+  },
+  {
+   "id": "orbitron",
+   "name": "Orbitron",
+   "group": "Sci-fi",
+   "file": "Orbitron-Variable.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  },
+  {
+   "id": "creepster",
+   "name": "Creepster",
+   "group": "Spooky",
+   "file": "Creepster-Regular.ttf",
+   "license": "OFL-1.1",
+   "licenseFile": "OFL.txt"
+  }
+ ],
+ "sound": [
+  {
+   "id": "retro",
+   "name": "Retro 8-bit"
+  },
+  {
+   "id": "cartoon",
+   "name": "Cartoon"
+  },
+  {
+   "id": "bubble",
+   "name": "Bubbles"
+  },
+  {
+   "id": "laser",
+   "name": "Space laser"
+  },
+  {
+   "id": "chime",
+   "name": "Soft chime"
+  },
+  {
+   "id": "drums",
+   "name": "Drums"
+  },
+  {
+   "id": "coin",
+   "name": "Arcade coins"
+  },
+  {
+   "id": "quiet",
+   "name": "Quiet"
+  }
+ ],
+ "bundles": [
+  {
+   "name": "Sunny summer",
+   "cursor": "flower-yellow",
+   "sky": "toon-day",
+   "font": "baloo-2",
+   "sound": "cartoon"
+  },
+  {
+   "name": "Sweet",
+   "cursor": "heart-pink",
+   "sky": "cotton-candy",
+   "font": "bubblegum-sans",
+   "sound": "bubble"
+  },
+  {
+   "name": "Cozy winter",
+   "cursor": "star-blue",
+   "sky": "snowy",
+   "font": "fredoka",
+   "sound": "chime"
+  },
+  {
+   "name": "Retro arcade",
+   "cursor": "arrow-green",
+   "sky": "pixel-night",
+   "font": "press-start-2p",
+   "sound": "retro"
+  },
+  {
+   "name": "Space",
+   "cursor": "star-gold",
+   "sky": "galaxy",
+   "font": "orbitron",
+   "sound": "laser"
+  },
+  {
+   "name": "Spooky",
+   "cursor": "moon-purple",
+   "sky": "blood-moon",
+   "font": "creepster",
+   "sound": "drums"
+  },
+  {
+   "name": "Under the sea",
+   "cursor": "sparkle-aqua",
+   "sky": "underwater",
+   "font": "comic-neue",
+   "sound": "bubble"
+  },
+  {
+   "name": "Calm",
+   "cursor": "arrow-white",
+   "sky": "sunset",
+   "font": "patrick-hand",
+   "sound": "quiet"
+  },
+  {
+   "name": "Surprise me",
+   "cursor": "random",
+   "sky": "random",
+   "font": "random",
+   "sound": "random"
+  }
+ ]
+}
