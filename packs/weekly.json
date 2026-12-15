@@ -1,0 +1,50 @@
+{
+  "week": "2026-W51",
+  "kind": "sky",
+  "name": "Winter night",
+  "about": "Northern lights over snowy hills, painted from code for Potatite",
+  "files": [
+    {
+      "name": "ft.png",
+      "path": "2026-w51/ft.png",
+      "size": 97827,
+      "sha256": "82bf31e48ad1d73f73dfe06c5abbe15c41d5b2c28730954698468d47264e4cdc"
+    },
+    {
+      "name": "lf.png",
+      "path": "2026-w51/lf.png",
+      "size": 134229,
+      "sha256": "492cb276cbb1284bdd5cae4d57ffef614475efae51b6cff0de05b69cd8490fc5"
+    },
+    {
+      "name": "bk.png",
+      "path": "2026-w51/bk.png",
+      "size": 123962,
+      "sha256": "9478d1803a32dc5b3428e76345026d36b7da3dfe50a35c2f89eda22d343ad26d"
+    },
+    {
+      "name": "rt.png",
+      "path": "2026-w51/rt.png",
+      "size": 116783,
+      "sha256": "153cd937f8ec6b6b86d87092c320ad95de49921d20be2f071125a4d460648195"
+    },
+    {
+      "name": "up.png",
+      "path": "2026-w51/up.png",
+      "size": 110133,
+      "sha256": "63fd2a10a1c5f4ac6cbcf9c8d74c1da792f1292796622881961ecda53973dfad"
+    },
+    {
+      "name": "dn.png",
+      "path": "2026-w51/dn.png",
+      "size": 56358,
+      "sha256": "adacfb5e37e96febc957f6b59768c77daa04bd02e11a7ba1f7d2e2a76a49d402"
+    },
+    {
+      "name": "preview.png",
+      "path": "2026-w51/preview.png",
+      "size": 34407,
+      "sha256": "0f9101901e38e23f74a92a4908aec636745de7ceefe1accdebda5aed79f82795"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pack gallery · Potatite</title>
+<meta name="description" content="Every cursor, sky, font and sound pack in Potatite, this week's community pack, and past weeks. Pick a few and copy one code.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+<script>try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}</script>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><img src="img/logo.png" alt="">Potatite</a>
+    <a class="ver" href="whats-new.html">v0.5.0</a>
+    <nav class="nav-links">
+      <a href="index.html#features">Features</a>
+      <a href="packs.html" aria-current="page">Packs</a>
+      <a href="whats-new.html">What's new</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="extension.html">Extension</a>
+      <a href="https://buymeacoffee.com/potatite" target="_blank" rel="noopener">Support me</a>
+    </nav>
+    <div class="nav-end">
+      <a class="btn main small" href="https://github.com/potatite/potatite.github.io/releases/latest/download/Potatite-Setup-0.5.0.exe">Download
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg></a>
+      <button class="theme-btn" id="theme" type="button" aria-label="Switch light or dark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap gallery">
+  <div class="g-head">
+    <h1>Pack gallery</h1>
+    <p>Every pack that comes with Potatite, plus the Pack of the week. Click the packs you like, copy the code at the bottom, then in Potatite open <b>Games</b>, press <b>Import</b> on any game and paste it.</p>
+  </div>
+
+  <section id="weekly" class="g-sec" hidden>
+    <h2>Pack of the week</h2>
+    <p class="g-sub">A cursor or sky made by a Potatite player, picked every Monday and checked for unsafe pictures first. Get it in Potatite: <b>Games</b>, then <b>Pack of the week</b>.</p>
+    <div id="weekly-now"></div>
+    <h3 id="past-head" hidden>Past weeks</h3>
+    <p class="g-sub" id="past-sub" hidden>In Potatite press <b>Past weeks</b> on the Pack of the week row to get one of these.</p>
+    <div class="g-grid wide" id="past"></div>
+  </section>
+
+  <section class="g-sec">
+    <h2>Bundles</h2>
+    <p class="g-sub">One click picks a cursor, sky, font and sounds that go together.</p>
+    <div class="g-grid wide" id="bundles"></div>
+  </section>
+
+  <section class="g-sec">
+    <h2>Cursors</h2>
+    <div class="g-grid" id="cursor"></div>
+  </section>
+  <section class="g-sec">
+    <h2>Skies</h2>
+    <p class="g-sub">Only shows in games that use Roblox's default sky.</p>
+    <div class="g-grid wide" id="sky"></div>
+  </section>
+  <section class="g-sec">
+    <h2>Fonts</h2>
+    <p class="g-sub">Free fonts under the SIL Open Font License or Apache License. Each one's license is linked on its tile.</p>
+    <div class="g-grid" id="font"></div>
+  </section>
+  <section class="g-sec">
+    <h2>Sounds</h2>
+    <p class="g-sub">Made for Potatite. Press play to hear the jump sound.</p>
+    <div class="g-grid" id="sound"></div>
+  </section>
+  <p class="g-err" id="err" hidden>The pack list didn't load. Refresh the page to try again.</p>
+</main>
+
+<div class="g-bar" id="bar">
+  <div class="wrap g-bar-in">
+    <div class="g-picks" id="picks">Nothing picked yet. Click a pack or a bundle.</div>
+    <input id="code" class="g-code" type="text" readonly aria-label="Pack code" placeholder="Your code shows here">
+    <button class="btn main small" id="copy" type="button" disabled>Copy code</button>
+    <button class="btn small" id="clear" type="button" disabled>Clear</button>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 the Potatite developers · MIT License</span>
+    <span>Potatite isn't affiliated with Roblox Corporation. Roblox is a trademark of Roblox Corporation.</span>
+    <a href="index.html">Back to Potatite</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="privacy.html">Privacy</a>
+  </div>
+</footer>
+<script src="site.js"></script>
+<script src="packs.js"></script>
+</body>
+</html>

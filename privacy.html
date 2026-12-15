@@ -13,9 +13,10 @@
 <header class="nav">
   <div class="nav-inner">
     <a class="brand" href="index.html"><img src="img/logo.png" alt="">Potatite</a>
-    <span class="ver">v0.4.0</span>
+    <a class="ver" href="whats-new.html" title="What's new in 0.5.0">v0.5.0 · new</a>
     <nav class="nav-links">
       <a href="index.html#features">Features</a>
+      <a href="packs.html">Packs</a>
       <a href="index.html#safe">Safety</a>
       <a href="index.html#faq">FAQ</a>
       <a href="extension.html">Extension</a>
@@ -24,7 +25,7 @@
       <a href="https://buymeacoffee.com/potatite" target="_blank" rel="noopener">Support me</a>
     </nav>
     <div class="nav-end">
-      <a class="btn main small" href="https://github.com/potatite/potatite.github.io/releases/latest/download/Potatite-Setup-0.4.0.exe">Download
+      <a class="btn main small" href="https://github.com/potatite/potatite.github.io/releases/latest/download/Potatite-Setup-0.5.0.exe">Download
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg></a>
       <button class="theme-btn" id="theme" type="button" aria-label="Switch light or dark">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
@@ -35,10 +36,10 @@
 
 <main class="wrap terms">
   <h1>Privacy Policy</h1>
-  <p>Last updated: December 13, 2026. This covers the Potatite launcher and the Potatite for Roblox browser extension.</p>
+  <p>Last updated: December 14, 2026. This covers the Potatite launcher and the Potatite for Roblox browser extension.</p>
 
   <h2>The short version</h2>
-  <p>Potatite has no servers and no accounts. It doesn't collect, sell or share anything about you. Your settings and notes stay on your own device (and in your browser's own sync, if you use it).</p>
+  <p>Potatite has no accounts. It doesn't collect, sell or share anything about you. Your settings and notes stay on your own device (and in your browser's own sync, if you use it). The only thing that ever leaves your PC for a Potatite server is a cursor or sky you made in the launcher, and only if you said yes to Pack of the week (see below).</p>
 
   <h2>Potatite for Roblox (browser extension)</h2>
   <h3>What it stores, and where</h3>
@@ -77,7 +78,18 @@
   <p>The use of information received from Roblox and Rolimons by Potatite for Roblox follows the Chrome Web Store User Data Policy, including the Limited Use requirements. Data is used only to show you features on Roblox pages and is never transferred, sold or used for adverts, credit checks or any other purpose.</p>
 
   <h2>Potatite launcher (Windows app)</h2>
-  <p>The launcher keeps its settings and history on your PC only. Game details and icons come from Roblox. If you use server lookups, only the server's public IP address is sent to ipinfo.io to find its region. Discord shows your activity only if you turn that on. It sends nothing about you to the Potatite developers.</p>
+  <p>The launcher keeps its settings and history on your PC only. Game details and icons come from Roblox. If you use server lookups, only the server's public IP address is sent to ipinfo.io to find its region. Discord shows your activity only if you turn that on. To look for a new version, it asks GitHub for the latest Potatite release when it starts (you can turn this off under Deployment); GitHub sees your IP address and Potatite's version number, nothing else. With the pack of the week on (Games tab), it fetches a small list from potatite.github.io, hosted by GitHub, at most once an hour while that tab is open, and downloads the pack only when you press Get it. If the session overlay is on, it asks Roblox's public server list for your server's ping and player count every few minutes, without your login. Pictures and sounds you make your own packs from stay on your PC; a .potatite file goes only where you send it. If you follow games for update alerts, it asks Roblox's public games API when those games last updated, without your login. Check my PC looks at your graphics card and memory on your PC only.</p>
+
+  <h3>Pack of the week</h3>
+  <p>The first time you make a cursor or sky in the pack maker, Potatite asks whether your packs can be Pack of the week. Nothing is uploaded unless you say yes, and you can change your mind any time on the Games tab, or turn it off for one pack with its trophy button.</p>
+  <ul>
+    <li><strong>What is uploaded:</strong> the pictures of cursors and skies you made, and the name you gave them. Never sounds, never packs you downloaded or a friend sent you, and never your Roblox name, id or login.</li>
+    <li><strong>Where:</strong> Potatite's pack server, a Cloudflare Worker with a Cloudflare D1 database. Nobody can download packs from it. Once a week a GitHub Action reads the packs, checks the pictures for unsafe content (with Potatite's own checks and Cloudflare Workers AI), and publishes one on this website.</li>
+    <li><strong>How you're known:</strong> by a random code made on your PC. The server keeps only a hash of it, so it can tell your packs apart from other people's, and so your Potatite can tell you when your pack is picked. To stop abuse, the server counts uploads and reports per day using a hash of your IP address that changes every day; those counters are deleted after 2 days.</li>
+    <li><strong>Deleting:</strong> turning sharing off, turning a pack's trophy off, or removing the pack deletes it from the server the next time Potatite is online. A pack that was already Pack of the week is taken off the website too.</li>
+    <li><strong>Reports:</strong> pressing Report on a weekly pack sends the week and the reason you picked. The server keeps them with a hash of your IP address, so one person can't report the same week many times, and deletes them after 90 days.</li>
+  </ul>
+  <p>It sends nothing else about you to the Potatite developers.</p>
 
   <h2>Children</h2>
   <p>Potatite doesn't collect personal information from anyone, including children.</p>
