@@ -125,14 +125,16 @@
       el("div", { class: "g-week-text" },
         el("div", { class: "g-when", text: now ? `This week · ${weekName(w.week)}` : weekName(w.week) }),
         el("div", { class: "g-week-name", text: `${String(w.name || "").slice(0, 60)} (${kind})` }),
-        el("div", { class: "g-small", text: w.about ? String(w.about).slice(0, 200) : w.pack ? "Made by a Potatite player." : "Made by the Potatite developers." })));
+        el("div", { class: "g-small", text: w.about ? String(w.about).slice(0, 200) : "Made by a Potatite player." })));
   }
 
   async function loadWeekly() {
     const [now, past] = await Promise.all([getJson("packs/weekly.json").catch(() => null), getJson("packs/archive.json").catch(() => [])]);
-    if (!now || !/^\d{4}-W\d{2}$/.test(now.week || "")) return;
+    // players' packs only (they carry a pack id); built-in packs are never Pack of the week
+    const player = (w) => w && /^\d{4}-W\d{2}$/.test(w.week || "") && /^p[0-9a-f]{20}$/.test(w.pack || "");
+    if (!player(now)) return;
     $("weekly-now").replaceChildren(weeklyCard(now, true));
-    const list = (Array.isArray(past) ? past : []).filter((w) => w && /^\d{4}-W\d{2}$/.test(w.week || "") && w.week !== now.week);
+    const list = (Array.isArray(past) ? past : []).filter((w) => player(w) && w.week !== now.week);
     $("past").replaceChildren(...list.map((w) => weeklyCard(w, false)));
     $("past-head").hidden = $("past-sub").hidden = !list.length;
     $("weekly").hidden = false;
