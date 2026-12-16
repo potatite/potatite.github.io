@@ -99,7 +99,8 @@ async function run({ api, ai, site, now = new Date(), log = console.log }) {
     if (picked) {
       // the old pack goes into the archive first
       const archive = readJson(path.join(PACKS, "archive.json"), []);
-      if (current?.week && !archive.some((x) => x.week === current.week)) archive.unshift(current);
+      // (players' packs only: an old built-in pack without a pack id never goes in)
+      if (current?.week && current.pack && !archive.some((x) => x.week === current.week)) archive.unshift(current);
       const dir = week.toLowerCase();
       fs.mkdirSync(path.join(PACKS, dir), { recursive: true });
       const files = Object.entries(picked.files).map(([name, b]) => {
