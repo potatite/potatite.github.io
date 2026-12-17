@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Potatite: a Roblox launcher that changes per game</title>
-<meta name="description" content="Potatite is a free Roblox launcher and companion for Windows. Per-game presets, mods, FastFlags, a join popup, Discord status and play history. No cheats, no login needed.">
+<title>Potatite: free tools for Roblox players</title>
+<meta name="description" content="Potatite makes free tools for Roblox players: a browser extension for roblox.com and the Potatite launcher for Windows. No cheats, no login needed.">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="style.css">
 <script>try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}</script>
@@ -14,20 +14,15 @@
 <header class="nav">
   <div class="nav-inner">
     <a class="brand" href="index.html"><img src="img/logo.png" alt="">Potatite</a>
-    <a class="ver" href="whats-new.html" title="What's new in 0.5.6">v0.5.6 · new</a>
     <nav class="nav-links">
-      <a href="#features">Features</a>
-      <a href="packs.html">Packs</a>
-      <a href="whats-new.html">What's new</a>
-      <a href="#safe">Safety</a>
-      <a href="#faq">FAQ</a>
+      <a href="launcher.html">Launcher</a>
       <a href="extension.html">Extension</a>
+      <a href="packs.html">Packs</a>
       <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
       <a href="https://buymeacoffee.com/potatite" target="_blank" rel="noopener">Support me</a>
     </nav>
     <div class="nav-end">
-      <a class="btn main small" href="https://github.com/potatite/potatite.github.io/releases/latest/download/Potatite-Setup-0.5.6.exe">Download
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg></a>
       <button class="theme-btn" id="theme" type="button" aria-label="Switch light or dark">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
       </button>
@@ -38,180 +33,30 @@
 <main>
   <section class="hero wrap">
     <h1 class="hero-logo"><img src="img/logo.png" alt=""><span>Potatite</span></h1>
-    <p class="tag">A Roblox launcher that changes per game. Mods, FastFlags and settings for every game you play, set up once and switched for you when you join.</p>
-    <a class="btn main big" href="https://github.com/potatite/potatite.github.io/releases/latest/download/Potatite-Setup-0.5.6.exe">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
-      Download for Windows</a>
-    <div class="req">Windows 10 and above · about 95 MB</div>
-    <div class="agree-line">By downloading you agree to the <a href="terms.html">Terms of Service</a>.</div>
-    <div class="stats">
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><b>6</b> languages</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/></svg><b>0</b> cheats, ever</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8H6a2 2 0 0 1 0-4h12v4M4 6v12a2 2 0 0 0 2 2h14v-4"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg><b>Free</b> and MIT licensed</span>
-    </div>
+    <p class="tag">Free tools for Roblox players. No cheats, and never your login.</p>
 
-    <div class="hero-shot tilt">
-      <img class="main-shot" src="img/integrations.png" alt="Potatite's settings window">
-      <div class="popup float-popup" aria-hidden="true">
-        <div class="p-top"><div class="p-icon"><img src="img/logo.png" alt=""></div>
-          <div><div class="p-title">Hot Potato</div><div class="p-sub">Joined with Potatite</div></div></div>
-        <dl><dt>Location</dt><dd>Frankfurt, Germany</dd><dt>Server uptime</dt><dd>2 h 14 min</dd><dt>You've played</dt><dd>3 h 40 min</dd></dl>
+    <div class="home-cards">
+      <div class="tile">
+        <h3>Potatite for Roblox</h3>
+        <span class="badge">Browser extension · v0.2.1</span>
+        <p>Adds a sortable server list and extra stats to game, profile and item pages on roblox.com, and lets you switch off the parts of the site you don't use.</p>
+        <a class="btn main" href="extension.html">See the extension</a>
       </div>
-    </div>
-
-    <div class="tags">
-      <span>Per-game presets</span><span>Cursors and skies</span><span>Sound packs</span><span>Share codes</span><span>Join popup</span><span>Close on leave</span><span>FastFlags</span>
-      <span>Pack maker</span><span>Pack of the week</span><span>Graphics in one click</span><span>Favourite servers</span><span>Discord status</span><span>Play stats</span><span>Server location</span><span>Light and dark</span>
-    </div>
-  </section>
-
-  <div class="section-head wrap" id="features">
-    <h2>Features</h2>
-    <p>What Potatite adds on top of Roblox's own launcher.</p>
-  </div>
-
-  <section class="block reveal">
-    <div class="wrap">
-      <h3>A clean, simple settings window</h3>
-      <p>Every switch says what it does in plain words, and what it sends, if anything. Search any setting from the sidebar.</p>
-      <div class="tabs" role="tablist">
-        <button role="tab" aria-selected="true" data-tab="0">Integrations</button>
-        <button role="tab" aria-selected="false" data-tab="1">FastFlags</button>
-        <button role="tab" aria-selected="false" data-tab="2">Roblox settings</button>
-      </div>
-      <div class="tilt shot-frame">
-        <img class="shot tab-shot on" src="img/integrations.png" alt="Integrations page: activity tracking, close on leave and join popup switches">
-        <img class="shot tab-shot" src="img/fastflags.png" alt="FastFlags page with presets for mesh detail, anti-aliasing and graphics quality">
-        <img class="shot tab-shot" src="img/roblox-settings.png" alt="Global Settings page with graphics quality, framerate limit and mouse sensitivity">
+      <div class="tile">
+        <h3>Potatite Launcher</h3>
+        <span class="badge">Windows app · v0.5.6 · no longer updated</span>
+        <p>A Roblox launcher with per-game presets, cursors, skies, sounds and FastFlags. It still works, but 0.5.6 is its last version.</p>
+        <a class="btn" href="launcher.html">See the launcher</a>
       </div>
     </div>
   </section>
-
-  <section class="block reveal">
-    <div class="wrap">
-      <h3>Make every game look and sound yours</h3>
-      <p>Pick a cursor, a sky, a font, sounds (jump, death, landing, footsteps, swimming, explosions) and emoji, for every game or a different set for each one. Make a cursor or sky in the pack maker or from your own picture, or use your own MP3s. Share your picks with a friend as a code, and get the Pack of the week, made by a Potatite player. See them all in the <a href="packs.html">pack gallery</a>.</p>
-      <div class="tilt shot-frame"><img class="shot" src="img/packs.png" alt="The Games tab with cursor tiles and a Your own tile"></div>
-      <div class="pair" style="margin-top:20px">
-        <figure><div class="tilt"><img class="shot" src="img/sky-3d.png" alt="3D view of a stormy sky with lightning"></div><figcaption>Drag to look around the sky</figcaption></figure>
-        <figure><div class="tilt"><img class="shot" src="img/packs-sounds.png" alt="Sound packs with Listen buttons"></div><figcaption>Listen before you pick</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="block reveal">
-    <div class="wrap">
-      <h3>Different settings for every game</h3>
-      <p>Want max frames in a shooter and full graphics in a showcase game? Make a preset for each one. Potatite applies the right FastFlags, mods and settings the moment you join.</p>
-      <div class="tilt shot-frame"><img class="shot" src="img/fastflags.png" alt="FastFlags presets"></div>
-    </div>
-  </section>
-
-  <section class="block reveal">
-    <div class="wrap">
-      <h3>Set up in about a minute</h3>
-      <p>Pick your language, light or dark, and where things go. Setup installs Potatite and Roblox for you with those choices.</p>
-      <div class="pair">
-        <figure><div class="tilt"><img class="shot" src="img/setup-welcome.png" alt="Setup welcome step with a language picker"></div><figcaption>Choose your language first</figcaption></figure>
-        <figure><div class="tilt"><img class="shot" src="img/setup-theme.png" alt="Setup step choosing dark, light or match Windows"></div><figcaption>Dark, light, or match Windows</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="block reveal">
-    <div class="wrap">
-      <h3>Speaks your language</h3>
-      <p>Every menu in Potatite and its setup comes in six languages.</p>
-      <div class="langs">
-        <div class="lang"><b>Welcome to Potatite</b><span>English</span></div>
-        <div class="lang"><b>Bienvenido a Potatite</b><span>Español</span></div>
-        <div class="lang"><b>Bem-vindo ao Potatite</b><span>Português (Brasil)</span></div>
-        <div class="lang"><b>Bienvenue dans Potatite</b><span>Français</span></div>
-        <div class="lang"><b>Willkommen bei Potatite</b><span>Deutsch</span></div>
-        <div class="lang"><b>Добро пожаловать в Potatite</b><span>Русский</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block reveal">
-    <div class="wrap">
-      <h3>Potatite vs. the normal launcher</h3>
-      <p>Roblox's own launcher just opens the game. Potatite opens it your way.</p>
-      <table class="compare">
-        <thead><tr><th></th><th>Potatite</th><th>Roblox launcher</th></tr></thead>
-        <tbody>
-          <tr><td>Per-game presets</td><td class="yes">✓</td><td class="no">–</td></tr>
-          <tr><td>Join popup with server location</td><td class="yes">✓</td><td class="no">–</td></tr>
-          <tr><td>Close Roblox when you leave</td><td class="yes">✓</td><td class="no">–</td></tr>
-          <tr><td>Cursor, sky, font, sounds and emoji per game</td><td class="yes">✓</td><td class="no">–</td></tr>
-          <tr><td>Cursor or sky from your own picture</td><td class="yes">✓</td><td class="no">–</td></tr>
-          <tr><td>Game search and server browser</td><td class="yes">✓</td><td class="no">–</td></tr>
-          <tr><td>FastFlag presets</td><td class="yes">✓</td><td class="no">–</td></tr>
-          <tr><td>Play history and stats</td><td class="yes">✓</td><td class="no">–</td></tr>
-          <tr><td>Favourite servers</td><td class="yes">✓</td><td class="no">–</td></tr>
-          <tr><td>Lock settings so they stop resetting</td><td class="yes">✓</td><td class="no">–</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="block reveal" id="safe">
-    <div class="wrap">
-      <h3>Safe by design</h3>
-      <p>Potatite only changes files and settings that Roblox itself lets players change.</p>
-      <div class="grid4">
-        <div class="tile"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></svg></div>
-          <h4>Not a cheat</h4><p>No injecting, no reading game memory, no aim help, no auto-clicking, no farming.</p></div>
-        <div class="tile"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
-          <h4>No login needed</h4><p>Never asks for your password or cookie. Anyone who does "for Potatite" is a scammer.</p></div>
-        <div class="tile"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
-          <h4>Stays on your PC</h4><p>Your settings and history never leave your computer. Nothing about you is sent to us.</p></div>
-        <div class="tile"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
-          <h4>Open about it</h4><p>It changes Roblox's settings files, shortcuts and which program opens Roblox links. That's it.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block reveal" id="faq">
-    <div class="wrap">
-      <h3>Frequently asked questions</h3>
-      <p>The things people ask most.</p>
-      <div class="faq">
-        <details><summary>Can I get banned for using Potatite?</summary><p>It's possible, but really unlikely. Potatite doesn't cheat and only uses settings and files Roblox lets players change, so normal use shouldn't get you banned. Still, no launcher can promise you'll never be banned: Roblox can change its rules at any time, and some games don't allow changes to the client. You use it at your own risk, so if you aren't sure something is allowed, leave it off.</p></details>
-        <details><summary>Do I have to update Potatite every time Roblox updates?</summary><p>No. Potatite downloads the newest Roblox by itself. When a new Potatite is out, it tells you on its Home page and updates in one click. See <a href="whats-new.html">what's new</a>.</p></details>
-        <details><summary>Why don't I see my sky in some games?</summary><p>Some games set their own sky, and Roblox always shows the game's sky over yours. Your sky shows in games that use Roblox's default sky. The same goes for sounds: games that use their own jump or death sounds keep them.</p></details>
-        <details><summary>Will it give me more FPS?</summary><p>It can help. You can raise the frame rate limit and turn down detail, separately for each game, or press Potato PC for the lightest graphics in one click. How much it helps depends on your PC and the game.</p></details>
-        <details><summary>Can the overlay show my FPS?</summary><p>No. Reading your FPS would mean looking inside Roblox while it runs, and Potatite never does that. The session overlay shows the server's ping and FPS from Roblox's public server list instead. For your own, press Shift+F5 in Roblox.</p></details>
-        <details><summary>Can I join my friends' servers?</summary><p>Not from Potatite. Seeing where friends play needs your Roblox login, and Potatite never asks for it. Use Join in the Roblox app. Potatite can save servers you've been in as favourites.</p></details>
-        <details><summary>Is it made by Roblox?</summary><p>No. Potatite is an unofficial tool. It isn't made, endorsed or supported by Roblox Corporation.</p></details>
-        <details><summary>Does it work with Bloxstrap or Fishstrap?</summary><p>It can sit alongside them. In setup you pick which one opens Roblox. If you keep another launcher, Potatite still tracks your games and puts your mods where that launcher reads them.</p></details>
-        <details><summary>Why does Windows say the file is unrecognised?</summary><p>New programs that aren't signed with a paid certificate get that warning until enough people have downloaded them. Only download Potatite from this site.</p></details>
-        <details><summary>Are my packs uploaded?</summary><p>Only if you say yes. The first time you make a cursor or sky, Potatite asks whether your packs can be Pack of the week. If you say yes, just those pictures and their names go to Potatite's pack server, with no Roblox name or account. Turn it off any time and they're deleted. Sounds and packs friends send you are never uploaded. Details are in the <a href="privacy.html">privacy policy</a>.</p></details>
-        <details><summary>How do I uninstall it?</summary><p>Open Windows Settings, go to Apps, find Potatite and choose Uninstall. Your Roblox account and everything on it isn't affected.</p></details>
-        <details><summary>Does it cost anything?</summary><p>No. Potatite is free, and its code is under the MIT License.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <div class="wrap">
-    <div class="cta reveal">
-      <img src="img/logo.png" alt="">
-      <h2>Ready to play your way?</h2>
-      <p>Free for Windows 10 and above. Setup takes about a minute.</p>
-      <a class="btn main big" href="https://github.com/potatite/potatite.github.io/releases/latest/download/Potatite-Setup-0.5.6.exe">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
-        Download for Windows</a>
-      <div class="agree-line">By downloading you agree to the <a href="terms.html">Terms of Service</a>.</div>
-      <p class="ext-plug">New: <a href="extension.html">Potatite for Roblox</a>, a free browser extension for roblox.com.</p>
-    </div>
-  </div>
 </main>
 
 <footer>
   <div class="wrap">
     <a class="brand" href="index.html"><img src="img/logo.png" alt="">Potatite</a>
     <span>© 2026 the Potatite developers · MIT License · Not affiliated with Roblox Corporation. Roblox is a trademark of Roblox Corporation.</span>
-    <a href="whats-new.html">What's new</a>
+    <a href="launcher.html">Launcher</a>
     <a href="extension.html">Browser extension</a>
     <a href="terms.html">Terms of Service</a>
     <a href="privacy.html">Privacy</a>
